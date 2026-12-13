@@ -79,7 +79,7 @@ export default function MessageBoard() {
       chainId: network.chainIdHex,
       chainName: network.chainName,
       rpcUrls: [network.rpc],
-      nativeCurrency: { name: network.currency, symbol: network.currency, decimals: 6 },
+      nativeCurrency: { name: network.currency, symbol: network.currency, decimals: 18 },
     }]);
   };
 
