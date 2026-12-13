@@ -66,11 +66,16 @@ export default function MessageBoard() {
     return null;
   };
 
-  const checkNetwork = async (provider) => {
+    const checkNetwork = async (provider) => {
     const net = await provider.getNetwork();
     if (Number(net.chainId) !== network.chainIdDecimal) {
       addLog("Switching network...");
-      await provider.send("wallet_switchEthereumChain", [{ chainId: network.chainIdHex }]);
+      try {
+        await provider.send("wallet_switchEthereumChain", [{ chainId: network.chainIdHex }]);
+      } catch (e) {
+        // любая ошибка переключения (сети нет в кошельке) -> добавляем сеть
+        await addNetworkToWallet();
+      }
     }
   };
 
