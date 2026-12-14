@@ -4,7 +4,7 @@ import { ethers } from "ethers";
 // !!! ПОСЛЕ ДЕПЛОЯ ВСТАВЬ СЮДА АДРЕСА СВОИХ КОНТРАКТОВ !!!
 const CONTRACTS = {
   hadrian: "0x86dFf514999A917b52C5a3C487Dfd99079EA2e39", // тестнет
-  rubicon: "0x0000000000000000000000000000000000000000", // мейннет
+  rubicon: "0xD19C68cc571817f1CA303aDa9a6cd22fC89988A7", // мейннет
 };
 
 const NETWORKS = {
